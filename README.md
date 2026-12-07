@@ -8,6 +8,16 @@ A colourful companion game for children, by [Studio Arc-en-ciel](https://studioa
   <img src="screenshots/icon-512.png" alt="Icon of Mon Œuf Magique" width="120">
 </p>
 
+## Disponible sur l'App Store
+
+Mon Œuf Magique est publié sur l'App Store (iPhone et iPad) depuis le 6 décembre 2026.
+
+<p align="center">
+  <a href="https://apps.apple.com/fr/app/mon-%C5%93uf-magique/id6828786327">
+    <img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/fr-fr?size=250x83" alt="Télécharger dans l'App Store" width="180">
+  </a>
+</p>
+
 <p align="center">
   <img src="screenshots/01-compagnon.png" alt="A baby fox in its room, with care gauges and actions" width="280">
   &nbsp;
@@ -36,7 +46,7 @@ This is a **showcase** only: a description and official screenshots. The source 
 
 ## 🧪 Looking for testers / On cherche des testeurs
 
-We're looking for families to test Studio Arc-en-ciel games before release. Nous cherchons des familles pour tester les jeux du Studio Arc-en-ciel avant leur sortie : **[sign up / s'inscrire](https://studioarcenciel.com/testeurs/)**.
+We're looking for families to test Studio Arc-en-ciel games, especially the Android version still on invitation. Nous cherchons des familles pour tester les jeux du Studio Arc-en-ciel, notamment la version Android encore en test sur invitation : **[sign up / s'inscrire](https://studioarcenciel.com/testeurs/)**.
 
 More about the studio: [studioarcenciel.com](https://studioarcenciel.com)
 
