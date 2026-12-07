@@ -10,7 +10,7 @@ A colourful companion game for children, by [Studio Arc-en-ciel](https://studioa
 
 ## Disponible sur l'App Store
 
-Mon Œuf Magique est publié sur l'App Store (iPhone et iPad) depuis le 6 décembre 2026.
+Mon Œuf Magique est officiellement publié sur l'App Store (iPhone et iPad) depuis le 6 décembre 2026 : version 1.0.15, classé 9 ans et plus.
 
 <p align="center">
   <a href="https://apps.apple.com/fr/app/mon-%C5%93uf-magique/id6828786327">
